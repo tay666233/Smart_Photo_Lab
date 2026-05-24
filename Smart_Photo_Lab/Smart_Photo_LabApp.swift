@@ -13,5 +13,6 @@ struct Smart_Photo_LabApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(width: 1180, height: 800)
     }
 }
